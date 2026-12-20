@@ -1,0 +1,27 @@
+{
+  "name": "TabiNote 2.0｜日系旅遊手帳",
+  "short_name": "TabiNote",
+  "description": "支援多人協作、多幣別分帳、AI 行程規劃與離線檢視的日系旅遊手帳",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F7F5ED",
+  "theme_color": "#234B3B",
+  "lang": "zh-Hant",
+  "categories": ["travel", "productivity", "lifestyle"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
