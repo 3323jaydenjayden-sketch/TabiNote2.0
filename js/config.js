@@ -1,5 +1,5 @@
 export const APP_CONFIG = {
-  SUPABASE_URL: "https://cathdvrzzamgzivtjula.supabase.co",
+  SUPABASE_URL: "https://cathdvrzzamgzivtjula.supabase.co/rest/v1/",
   SUPABASE_PUBLISHABLE_KEY: "sb_publishable_KQsOYe4Yj-KJrdsH8rUgxw_NMN7FtDW",
 
   APP_VERSION: "2.0.0",
