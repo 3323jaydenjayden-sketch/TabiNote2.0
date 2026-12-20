@@ -2,7 +2,7 @@
 // TabiNote 2.0 — Supabase 連線、驗證與 Edge Functions 封裝
 // ============================================================
 
-import { createClient } from "https://esm.sh/@supabase/supabase-js@2.49.1";
+import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 import { APP_CONFIG, isSupabaseConfigured } from "./config.js";
 
 let _client = null;
